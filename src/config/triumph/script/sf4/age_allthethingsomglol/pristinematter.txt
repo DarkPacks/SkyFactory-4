@@ -33,7 +33,7 @@ criteria13= addCriteria("Pristine Shulker Matter", "minecraft:inventory_changed"
 criteria13.addItem(<deepmoblearning:pristine_matter_shulker>)
 criteria14= addCriteria("Pristine Guardian Matter", "minecraft:inventory_changed")
 criteria14.addItem(<deepmoblearning:pristine_matter_guardian>)
-criteria16= addCriteria("Pristine Tinkers Slime Matter", "minecraft:inventory_changed")
+criteria16= addCriteria("Pristine Blue Slime Matter", "minecraft:inventory_changed")
 criteria16.addItem(<deepmoblearning:pristine_matter_tinker_slime>)
 criteria17= addCriteria("Pristine Twilight Forest Matter", "minecraft:inventory_changed")
 criteria17.addItem(<deepmoblearning:pristine_matter_twilight_forest>)
